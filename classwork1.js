@@ -1,3 +1,5 @@
+
+
 /*
 create 5 variables and assign them values of different data types. 
 Then, use console.log() to print the values of these variables to the console.
